@@ -7,3 +7,9 @@ public class Hello {
         System.out.println("Hello World");
     }
 }
+
+class Alemon {
+    public void escreveSaudacaoAlemao() {
+        System.out.println("Hallo Welt");
+    }
+}
